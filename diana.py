@@ -14,6 +14,7 @@ CONCEITOS ABORDADOS NESTE ARQUIVO:
   7. Configuração por variável de ambiente ou arquivo .env
 """
 
+
 import os
 import sys
 import json
