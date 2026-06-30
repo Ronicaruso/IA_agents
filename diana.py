@@ -1,7 +1,7 @@
 """
 =============================================================
   AGENTE DE IA — Case de Estudos em Python
-  Powered by Anthropic Claude (claude-sonnet-4-6)
+  Criado por Roni Caruso --- https://www.linkedin.com/in/roni-caruso/
 =============================================================
 
 CONCEITOS ABORDADOS NESTE ARQUIVO:
@@ -106,6 +106,7 @@ def _validar_api_key():
         # não encerra — pode ser uma chave de proxy/test; apenas avisa
 
 _validar_api_key()
+
 
 
 # ─────────────────────────────────────────────
