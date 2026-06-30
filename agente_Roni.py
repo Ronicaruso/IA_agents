@@ -125,7 +125,7 @@ MAX_TOKENS = 1024
 # 2. SYSTEM PROMPT — "ALMA" DO AGENTE
 # ─────────────────────────────────────────────
 
-SYSTEM_PROMPT = """Você é a Agente Diana, um assistente inteligente criado para fins educacionais.
+SYSTEM_PROMPT = """Você é o Agente Roni, um assistente inteligente criado para fins educacionais.
 
 Sua personalidade:
 - Didático: explica conceitos de forma clara e com exemplos
@@ -315,7 +315,7 @@ class AgenteIA:
         if not blocos_ferramenta:
             return None
 
-        print("\n  [Diana usando ferramentas...]")
+        print("\n  [Roni usando ferramentas...]")
 
         self.historico.append({
             "role": "assistant",
@@ -434,7 +434,7 @@ def main():
 
     print()
     print("═" * 55)
-    print("      Olá. Me chamo Diana")
+    print("      Olá. Me chamo Roni")
     print("═" * 55)
     print("  Desenvolvido por Roni Caruso /  www.linkedin.com/in/roni-caruso /")
     print("═" * 55)
@@ -478,7 +478,7 @@ def main():
         print()
         try:
             resposta = agente.chat(entrada)
-            print(f"  Diana: {resposta}")
+            print(f"  Roni: {resposta}")
         except Exception as erro:
             print(f"  [Erro na API: {erro}]")
 
